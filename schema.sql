@@ -71,11 +71,11 @@ CREATE TABLE IF NOT EXISTS order_items (
 		FOREIGN KEY (product_id) REFERENCES products(id) ON DELETE RESTRICT	
 );
 
+
 SELECT table_name
 FROM information_schema.tables
 WHERE table_schema = 'public'
 ORDER BY table_name;
-
 
 
 
